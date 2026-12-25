@@ -1,0 +1,133 @@
+[
+ {
+  "label": "W1_store_preimage_share_v2_victim",
+  "method": "spark.SparkService/store_preimage_share_v2",
+  "data": {
+   "paymentHash": "WlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlo=",
+   "encryptedPreimageShares": {
+    "0000000000000000000000000000000000000000000000000000000000000001": "MzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMw==",
+    "0000000000000000000000000000000000000000000000000000000000000002": "MzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMw==",
+    "0000000000000000000000000000000000000000000000000000000000000003": "MzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMw=="
+   },
+   "threshold": 2,
+   "invoiceString": "lnbc1invalid",
+   "userIdentityPublicKey": "A3V5rugYkfw6KMvnsT5WUDHUYki0IPs53LMIWY9HK0UT"
+  }
+ },
+ {
+  "label": "W2_create_delegation_grant_victim",
+  "method": "spark.SparkService/create_delegation_grant",
+  "data": {
+   "grant": {
+    "grantId": "86ae6010-f51b-4b6f-a70b-dc0b0c8cfe0a",
+    "ownerIdentityPublicKey": "A3V5rugYkfw6KMvnsT5WUDHUYki0IPs53LMIWY9HK0UT",
+    "spenders": [
+     {
+      "spenderIdentityPublicKey": "A2p/LfTZDK5llWB2+8/17n5l7MDThkgqkhbsgWMVzcCu",
+      "rollingWindowSeconds": "86400",
+      "perTxUnlimited": true,
+      "rollingUnlimited": true
+     }
+    ],
+    "expiryTime": "2026-12-26T12:00:00Z",
+    "scopeTransfer": true,
+    "scopeRenew": true,
+    "scopeClaim": false,
+    "version": "1",
+    "ownerSignature": "IiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIi",
+    "network": "MAINNET"
+   }
+  }
+ },
+ {
+  "label": "W3_start_transfer_v3_victim",
+  "method": "spark.SparkService/start_transfer_v3",
+  "data": {
+   "transferId": "f39c5a1f-b6cb-44a7-b0ff-afdbd10e6ae6",
+   "senderPackages": [
+    {
+     "ownerIdentityPublicKey": "A3V5rugYkfw6KMvnsT5WUDHUYki0IPs53LMIWY9HK0UT",
+     "transferPackage": {
+      "userSignature": "EREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREQ==",
+      "hashVariant": "HASH_VARIANT_V2",
+      "keyTweakPackage": {
+       "0000000000000000000000000000000000000000000000000000000000000001": "AQ=="
+      }
+     },
+     "receiverIdentityPublicKeys": {
+      "01a29768-a1a5-76da-8bc9-5d135efc3e2a": "AviqdFpSCOdwjiIYfiTqlWtOvsehVj96xkXF/ii4jqj5"
+     }
+    }
+   ],
+   "expiryTime": "2026-12-26T12:00:00Z"
+  }
+ },
+ {
+  "label": "W4_claim_transfer_victim_v2",
+  "method": "spark.SparkService/claim_transfer",
+  "data": {
+   "transferId": "01a2abfe-7be0-7123-9204-53c7cf79d527",
+   "ownerIdentityPublicKey": "A3V5rugYkfw6KMvnsT5WUDHUYki0IPs53LMIWY9HK0UT",
+   "claimPackage": {
+    "hashVariant": "HASH_VARIANT_V2",
+    "userSignature": "EREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREQ==",
+    "keyTweakPackage": {
+     "0000000000000000000000000000000000000000000000000000000000000001": "AQ=="
+    }
+   }
+  }
+ },
+ {
+  "label": "W5_initiate_preimage_swap_v4_victim",
+  "method": "spark.SparkService/initiate_preimage_swap_v4",
+  "data": {
+   "paymentHash": "WlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlpaWlo=",
+   "invoiceAmount": {
+    "valueSats": "1000",
+    "invoiceAmountProof": {
+     "bolt11Invoice": "lnbc1invalid"
+    }
+   },
+   "reason": "REASON_RECEIVE",
+   "attestorIdentityPublicKey": "A3V5rugYkfw6KMvnsT5WUDHUYki0IPs53LMIWY9HK0UT",
+   "attestorSignature": "EREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREQ==",
+   "transferV3Request": {
+    "transferId": "499612da-dfd6-4bed-97d3-13f67d8e24bc",
+    "senderPackages": [
+     {
+      "ownerIdentityPublicKey": "A3V5rugYkfw6KMvnsT5WUDHUYki0IPs53LMIWY9HK0UT",
+      "transferPackage": {
+       "userSignature": "EREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREQ==",
+       "hashVariant": "HASH_VARIANT_V2",
+       "keyTweakPackage": {
+        "0000000000000000000000000000000000000000000000000000000000000001": "AQ=="
+       }
+      },
+      "receiverIdentityPublicKeys": {
+       "01a29768-a1a5-76da-8bc9-5d135efc3e2a": "AviqdFpSCOdwjiIYfiTqlWtOvsehVj96xkXF/ii4jqj5"
+      }
+     }
+    ],
+    "expiryTime": "2026-12-26T12:00:00Z"
+   }
+  }
+ },
+ {
+  "label": "W6_install_leaf_decompositions_victim",
+  "method": "spark.SparkService/install_leaf_decompositions",
+  "data": {
+   "grantId": "b4291cac-a2c0-4b74-a943-dcbbfdbff028",
+   "ownerIdentityPublicKey": "A3V5rugYkfw6KMvnsT5WUDHUYki0IPs53LMIWY9HK0UT",
+   "installs": [
+    {
+     "leafId": "01a29768-a1a5-76da-8bc9-5d135efc3e2a",
+     "delegateSigningPublicKey": "AviqdFpSCOdwjiIYfiTqlWtOvsehVj96xkXF/ii4jqj5"
+    }
+   ],
+   "keyTweakPackage": {
+    "0000000000000000000000000000000000000000000000000000000000000001": "AQ=="
+   },
+   "ownerSignature": "IiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIi"
+  }
+ }
+]
